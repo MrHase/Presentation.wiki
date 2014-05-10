@@ -1,0 +1,2 @@
+This is the wiki for the project _Presentation_, a tool that is used to present slides built with LaTeX Beamer and should run on Win,Linux and OSX.
+
