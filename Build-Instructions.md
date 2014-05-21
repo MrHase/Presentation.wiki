@@ -15,11 +15,11 @@ brew install qt5
 ```
 * Install poppler with qt5 support. This is the tricky part, cause we need to change the recipe that is used by homebrew to install poppler.
   * Edit the recipe with: 
-```bash 
-brew edit poppler
-```
+  ```bash 
+  brew edit poppler
+  ```
   * Add the following lines to the script in the corresponding areas:
-```ruby
+  ```ruby
    ...
    option 'with-qt5', 'BUild qt5 backend'
    ...
@@ -31,7 +31,7 @@ brew edit poppler
     end
    ...
    args << ( build.with?('qt5') ? '--enable-poppler-qt5' : '--disable-poppler-qt5' )
-``` 
+  ``` 
 * Now we are able to build poppler with qt5 support by: 
 ```bash
 brew install poppler --with-qt5 -v
