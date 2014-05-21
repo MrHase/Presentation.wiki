@@ -14,11 +14,11 @@ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 brew install qt5
 ```
 * Install poppler with qt5 support. This is the tricky part, cause we need to change the recipe that is used by homebrew to install poppler.
-* Edit the recipe with: 
+  * Edit the recipe with: 
 ```bash 
 brew edit poppler
 ```
-* Add the following lines to the script in the corresponding areas:
+  * Add the following lines to the script in the corresponding areas:
 ```ruby
    ...
    option 'with-qt5', 'BUild qt5 backend'
