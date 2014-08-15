@@ -11,3 +11,7 @@
 ## Translations for multiple languages
 * translations can support the usability of the app for different languages
 
+## Lecturer annotation options for each slide
+* In the preview screen for each slide a textbox will allow to set lecturer defined annotations
+* This will allow to use third party presentation tools to create slides and make your own annotations
+
