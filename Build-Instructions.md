@@ -35,6 +35,11 @@ brew install qt5
   ``` 
 
 * Install poppler with qt5 support. This is the tricky part, cause we need to change the recipe that is used by homebrew to install poppler.
+ * Edit the recipe with: 
+  ```bash 
+  brew edit poppler
+  ```
+ * Afterwards paste the following code to the recipe
 ```ruby
 require 'formula'
 
